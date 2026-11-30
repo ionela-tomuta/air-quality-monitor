@@ -1,1 +1,2 @@
 asyncua>=1.1
+psycopg[binary]>=3.2
