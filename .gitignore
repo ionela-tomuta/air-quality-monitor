@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and local config
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
